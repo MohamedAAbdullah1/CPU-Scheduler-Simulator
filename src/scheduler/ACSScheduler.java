@@ -117,8 +117,6 @@ public class ACSScheduler implements Scheduler {
                 currentProcess =
                         tier2.selectHighestPriorityProcess(tier2Ready);
 
-                tier2Ready.remove(currentProcess);
-
                 if (lastProcess != null && lastProcess != currentProcess) {
 
                     addContextSwitch(ganttChart, currentTime, contextSwitch);
@@ -133,14 +131,12 @@ public class ACSScheduler implements Scheduler {
 
                     // Tier 1 has higher priority
                     if (!tier1Ready.isEmpty()) {
-                        tier2Ready.add(currentProcess);
                         lastProcess = null;
                         continue;
                     }
                 }
 
                 // Reconsider Tier 2 priorities after context switch
-                tier2Ready.add(currentProcess);
 
                 agingManager.applyAging(tier2Ready, currentTime);
 
@@ -148,10 +144,6 @@ public class ACSScheduler implements Scheduler {
                         tier2.selectHighestPriorityProcess(tier2Ready);
 
                 tier2Ready.remove(currentProcess);
-
-                if (currentProcess.getStartTime() == -1) {
-                    currentProcess.setStartTime(currentTime);
-                }
 
                 int executionTime =
                         tier2.executeNonPreemptive(currentProcess);
