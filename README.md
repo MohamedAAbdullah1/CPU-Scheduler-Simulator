@@ -1,5 +1,5 @@
 
-# ⚙️ CPU Scheduling Simulator
+#  CPU Scheduling Simulator
 ### Simulating the Decisions Behind Every Running Process
 
 <p align="center">
@@ -12,7 +12,7 @@
 
 ---
 
-## 🧠 About the Project
+##  About the Project
 
 How does an operating system decide which process gets the CPU next?
 
@@ -20,7 +20,7 @@ This project explores that question by implementing and simulating CPU schedulin
 
 Developed as part of the **Operating Systems (CS241)** course at the **Faculty of Computers and Artificial Intelligence, Cairo University**.
 
-## 🚀 Scheduling Algorithms
+##  Scheduling Algorithms
 
 ### 1. Preemptive Shortest Job First (SJF)
 
@@ -42,7 +42,7 @@ A custom multi-tier scheduling strategy designed to handle different types of wo
 
 ACS demonstrates how a scheduler can balance responsiveness, fairness, and CPU utilization using different scheduling strategies.
 
-## 📊 Performance Analysis
+##  Performance Analysis
 
 The simulator calculates scheduling metrics for individual processes and the overall workload:
 
@@ -54,11 +54,11 @@ The simulator calculates scheduling metrics for individual processes and the ove
 
 It also supports experimentation with different **Time Quantum (Q)** and **Context Switching (CS)** values to investigate their impact on scheduler performance.
 
-## 🖥️ Graphical User Interface
+##  Graphical User Interface
 
 The project includes a GUI bonus feature to make scheduler simulation and results easier to interact with and understand.
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 - **Java**
 - **Object-Oriented Programming (OOP)**
@@ -66,7 +66,7 @@ The project includes a GUI bonus feature to make scheduler simulation and result
 - **Data Structures & Queue-Based Simulation**
 - **GUI Development**
 
-## 🎯 What This Project Explores
+##  What This Project Explores
 
 - How scheduling algorithms make CPU allocation decisions
 - The trade-off between responsiveness and CPU utilization
@@ -74,7 +74,7 @@ The project includes a GUI bonus feature to make scheduler simulation and result
 - How priority aging can help prevent starvation
 - How to compare scheduling strategies using measurable metrics
 
-## 👥 Team
+##  Team
 
 Built collaboratively by a team of **[4–5 members]** as part of CS241 at Cairo University.
 
@@ -84,7 +84,7 @@ Built collaboratively by a team of **[4–5 members]** as part of CS241 at Cairo
 - [Team Member 4]
 - [Team Member 5 — if applicable]
 
-## 📚 Academic Context
+##  Academic Context
 
 **Course:** CS241 — Operating Systems  
 **Assignment:** Assignment 2 — Cloud-Cluster CPU Scheduling  
