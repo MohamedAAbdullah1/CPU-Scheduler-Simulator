@@ -76,13 +76,12 @@ The project includes a GUI bonus feature to make scheduler simulation and result
 
 ##  Team
 
-Built collaboratively by a team of **[4–5 members]** as part of CS241 at Cairo University.
+Built collaboratively by a team of **[4 members]** as part of CS241 at Cairo University.
 
-- [Team Member 1]
-- [Team Member 2]
-- [Team Member 3]
-- [Team Member 4]
-- [Team Member 5 — if applicable]
+- [Abdullah Basyouni]
+- [Mohamed Abdullah]
+- [Ayman Esmail]
+- [Ibrahim Ahmed]
 
 ##  Academic Context
 
